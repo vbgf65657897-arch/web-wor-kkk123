@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Academics Education</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f5f5f5;
+    }
+
+    /* NAVBAR */
+    .navbar{
+      background:#002b5c;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:15px 60px;
+    }
+
+    .logo{
+      color:#fff;
+      font-size:24px;
+      font-weight:bold;
+    }
+
+    .menu{
+      display:flex;
+      gap:30px;
+      list-style:none;
+    }
+
+    .menu li a{
+      color:white;
+      text-decoration:none;
+      font-size:14px;
+      transition:0.3s;
+    }
+
+    .menu li a:hover{
+      color:#ffc107;
+    }
+
+    .btn{
+      background:#ffc107;
+      color:#000;
+      padding:10px 20px;
+      text-decoration:none;
+      font-weight:bold;
+      border-radius:4px;
+    }
+
+    /* HERO SECTION */
+    .hero{
+      height:500px;
+      background:url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=1400&auto=format&fit=crop') center/cover no-repeat;
+      position:relative;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+    }
+
+    .overlay{
+      position:absolute;
+      inset:0;
+      background:rgba(0,0,0,0.5);
+    }
+
+    .hero-content{
+      position:relative;
+      z-index:2;
+    }
+
+    .hero h1{
+      font-size:55px;
+      margin-bottom:20px;
+    }
+
+    .hero p{
+      width:70%;
+      margin:auto;
+      line-height:1.7;
+      margin-bottom:25px;
+    }
+
+    .hero-btn{
+      background:#002b5c;
+      color:white;
+      padding:14px 30px;
+      text-decoration:none;
+      border-radius:5px;
+      font-weight:bold;
+    }
+
+    /* FEATURES */
+    .features{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      margin-top:-50px;
+      position:relative;
+      z-index:3;
+      padding:0 60px;
+    }
+
+    .feature-box{
+      background:#003b78;
+      color:white;
+      padding:30px;
+      border:1px solid rgba(255,255,255,0.2);
+    }
+
+    .feature-box h3{
+      margin-bottom:10px;
+      color:#ffc107;
+    }
+
+    /* ABOUT SECTION */
+    .about{
+      padding:80px 20px;
+      text-align:center;
+      background:white;
+    }
+
+    .about h2{
+      font-size:42px;
+      color:#002b5c;
+      margin-bottom:20px;
+    }
+
+    .about p{
+      max-width:700px;
+      margin:auto;
+      color:#555;
+      line-height:1.8;
+    }
+
+    .students{
+      margin-top:40px;
+      width:100%;
+      max-width:700px;
+      border-radius:10px;
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:768px){
+
+      .navbar{
+        flex-direction:column;
+        gap:20px;
+        padding:20px;
+      }
+
+      .menu{
+        flex-wrap:wrap;
+        justify-content:center;
+      }
+
+      .hero h1{
+        font-size:35px;
+      }
+
+      .hero p{
+        width:90%;
+      }
+
+      .features{
+        grid-template-columns:1fr;
+        padding:20px;
+        margin-top:0;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">ACADEMICS</div>
+
+    <ul class="menu">
+      <li><a href="#">HOME</a></li>
+      <li><a href="#">PAGES</a></li>
+      <li><a href="#">COURSES</a></li>
+      <li><a href="#">RESEARCH</a></li>
+      <li><a href="#">NEWS</a></li>
+      <li><a href="#">GALLERY</a></li>
+      <li><a href="#">CONTACT</a></li>
+    </ul>
+
+    <a href="#" class="btn">APPLY NOW</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+      <h1>Best Education For Design</h1>
+
+      <p>
+        Simply dummy text of the printing and typesetting industry.
+        Lorem Ipsum has been the industry's standard dummy text ever.
+      </p>
+
+      <a href="#" class="hero-btn">START A COURSE</a>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+
+    <div class="feature-box">
+      <h3>Scholarship Facility</h3>
+      <p>
+        Simply dummy text printing typesetting industry.
+      </p>
+    </div>
+
+    <div class="feature-box">
+      <h3>Skilled Lecturers</h3>
+      <p>
+        Simply dummy text printing typesetting industry.
+      </p>
+    </div>
+
+    <div class="feature-box">
+      <h3>Book Library & Store</h3>
+      <p>
+        Simply dummy text printing typesetting industry.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about">
+
+    <h2>Welcome To Academics</h2>
+
+    <p>
+      Lorem Ipsum is simply dummy text of the printing and typesetting
+      industry. Lorem Ipsum has been the industry's standard dummy text
+      ever since the 1500s.
+    </p>
+
+    <img class="students"
+      src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop"
+      alt="Students">
+  </section>
+
+</body>
+</html>
